@@ -9,7 +9,6 @@
 
 ## Highlights
 - **Interactive Hero & Particles:** Typing animation, HTML5 canvas particle network, smooth Framer Motion transitions, and downloadable PDF resume (`public/ManikantaDabbati_Resume.pdf`).
-- **Featured Projects Showcase:** Directly links to verified repositories — **MindQ**, **Retail Shelf Monitoring**, **Telangana Atlas** (with downloadable `v1.0.0` offline release), **FixMate**, and **AI Personal Examiner**.
 - **Full Developer Profile:** About stats, animated skill bars, education/experience timeline, certifications, SEO/OpenGraph metadata with Person JSON-LD, and a `mailto:` contact form.
 - **SSR & Edge Ready:** Configured with TanStack Start server entry (`src/server.ts`) and Cloudflare Wrangler (`wrangler.jsonc`).
 

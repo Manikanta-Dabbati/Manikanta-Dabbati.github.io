@@ -62,16 +62,6 @@ export const projects = [
     accent: "from-amber-500/30 to-teal-500/30",
   },
   {
-    title: "FixMate",
-    subtitle: "Roadside & Home Service Dispatch Platform",
-    description:
-      "Hyderabad dispatch platform with OIDC/CSRF auth, PostgreSQL advisory-locked 15 km puncture matching, Flyway V1–V9 scheduling/capacity triggers, quotes, chat, Caddy HTTPS, and 18 PG test suites.",
-    tech: ["Java 21", "Spring Boot 3.5", "PostgreSQL 17", "Next.js 16", "OIDC"],
-    github: "https://github.com/Manikanta-Dabbati/fixmate",
-    demo: "#",
-    accent: "from-blue-500/30 to-indigo-500/30",
-  },
-  {
     title: "AI Personal Examiner",
     subtitle: "Adaptive Technical Examiner MVP",
     description:
